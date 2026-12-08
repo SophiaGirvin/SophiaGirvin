@@ -17,11 +17,6 @@ I enjoy working with data, learning new technologies, and building practical app
 - Development: Streamlit, GitHub
 - Statistical Analysis and Data Visualization
 
-## Featured Project
-
-### Bloom Planner
-A personal productivity web application built using Python, Streamlit, and Supabase to organize school, work, and personal responsibilities.
-
 ## Campus Involvement
 - alpha Kappa Delta Phi
 - Model United Nations
