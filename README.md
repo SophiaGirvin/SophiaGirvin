@@ -1,16 +1,35 @@
-## Hi there 👋
 
-<!--
-**SophiaGirvin/SophiaGirvin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Sophia Girvin!
 
-Here are some ideas to get you started:
+I'm a Statistics student at Michigan State University with interests in data analytics, technology, software development, and problem-solving.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy working with data, learning new technologies, and building practical applications that solve everyday problems.
+
+## Education
+- Michigan State University
+- Major, Statistics
+- Minor, Business & Informational Technology 
+- Expected Graduation: 2028
+
+## Technical Skills
+- Programming: Python, R
+- Databases: SQL, Supabase
+- Development: Streamlit, GitHub
+- Statistical Analysis and Data Visualization
+
+## Featured Project
+
+### Bloom Planner
+A personal productivity web application built using Python, Streamlit, and Supabase to organize school, work, and personal responsibilities.
+
+## Campus Involvement
+- alpha Kappa Delta Phi
+- Model United Nations
+- Women in Business
+- BAA
+
+## Currently Exploring
+- Data Science and Analytics
+- Application Development
+- Database Management
+- IT Infrastructure
