@@ -12,10 +12,18 @@ I enjoy working with data, learning new technologies, and building practical app
 - Expected Graduation: 2028
 
 ## Technical Skills
-- Programming: Python, R
-- Databases: SQL, Supabase
-- Development: Streamlit, GitHub
-- Statistical Analysis and Data Visualization
+
+| Category | Technologies & Skills |
+|---|---|
+| Programming | Python, R, SQL |
+| Data Analysis | Pandas, NumPy, SciPy |
+| Machine Learning | Scikit-learn, XGBoost, LightGBM |
+| Data Visualization | Matplotlib, Seaborn |
+| Statistical Methods | Regression, Correlation Analysis, Cross-Validation, Hyperparameter Tuning |
+| Application Development | Streamlit, API Integration |
+| Databases | Supabase, PostgreSQL |
+| Development Tools | GitHub, Jupyter Notebook, RStudio, Anaconda |
+
 
 ## Campus Involvement
 - alpha Kappa Delta Phi
